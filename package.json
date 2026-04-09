@@ -1,0 +1,17 @@
+{
+  "name": "technoverse-clinical-ai-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js prototype for the Technoverse AI-powered smart clinical documentation system.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check app.js"
+  },
+  "keywords": [
+    "clinical-documentation",
+    "healthcare",
+    "nlp",
+    "prototype"
+  ],
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "CLM-ENC-1775756518555",
+    "encounterId": "ENC-1775756518555",
+    "patientId": "PAT-1001",
+    "payer": "CareSure Insurance",
+    "policyNumber": "POL-2026-8842",
+    "hospital": {
+      "id": "HOSP-CHENNAI-01",
+      "name": "Technoverse Partner Hospital",
+      "department": "General Medicine"
+    },
+    "updatedAt": "2026-04-09T17:41:58.578Z",
+    "status": "DRAFT_CODED",
+    "codes": [
+      {
+        "system": "ICD-10",
+        "code": "E11.65",
+        "label": "Type 2 diabetes mellitus with hyperglycemia",
+        "confidence": 94
+      },
+      {
+        "system": "ICD-10",
+        "code": "E11.40",
+        "label": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "confidence": 86
+      },
+      {
+        "system": "CPT",
+        "code": "99214",
+        "label": "Established patient outpatient evaluation and management",
+        "confidence": 81
+      },
+      {
+        "system": "CPT",
+        "code": "83036",
+        "label": "Hemoglobin A1c laboratory test",
+        "confidence": 90
+      },
+      {
+        "system": "ICD-10",
+        "code": "I10",
+        "label": "Essential hypertension",
+        "confidence": 72
+      }
+    ],
+    "medicines": [
+      {
+        "system": "RxNorm",
+        "code": "860975",
+        "label": "Metformin 500 MG oral tablet",
+        "confidence": 88
+      }
+    ],
+    "evidence": [
+      "Ordered test: HbA1c",
+      "Ordered test: basic metabolic panel",
+      "Prescribed medicine: metformin"
+    ],
+    "estimatedAmount": 4700
+  },
+  {
+    "id": "CLM-ENC-1775756515059",
+    "encounterId": "ENC-1775756515059",
+    "patientId": "PAT-1001",
+    "payer": "CareSure Insurance",
+    "policyNumber": "POL-2026-8842",
+    "hospital": {
+      "id": "HOSP-CHENNAI-01",
+      "name": "Technoverse Partner Hospital",
+      "department": "General Medicine"
+    },
+    "updatedAt": "2026-04-09T17:41:55.071Z",
+    "status": "DRAFT_CODED",
+    "codes": [
+      {
+        "system": "ICD-10",
+        "code": "E11.65",
+        "label": "Type 2 diabetes mellitus with hyperglycemia",
+        "confidence": 94
+      },
+      {
+        "system": "ICD-10",
+        "code": "E11.40",
+        "label": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "confidence": 86
+      },
+      {
+        "system": "CPT",
+        "code": "99214",
+        "label": "Established patient outpatient evaluation and management",
+        "confidence": 81
+      },
+      {
+        "system": "CPT",
+        "code": "83036",
+        "label": "Hemoglobin A1c laboratory test",
+        "confidence": 90
+      },
+      {
+        "system": "ICD-10",
+        "code": "I10",
+        "label": "Essential hypertension",
+        "confidence": 72
+      }
+    ],
+    "medicines": [
+      {
+        "system": "RxNorm",
+        "code": "860975",
+        "label": "Metformin 500 MG oral tablet",
+        "confidence": 88
+      }
+    ],
+    "evidence": [
+      "Ordered test: HbA1c",
+      "Ordered test: basic metabolic panel",
+      "Prescribed medicine: metformin"
+    ],
+    "estimatedAmount": 4700
+  },
+  {
+    "id": "CLM-ENC-1775756505155",
+    "encounterId": "ENC-1775756505155",
+    "patientId": "PAT-1001",
+    "payer": "CareSure Insurance",
+    "policyNumber": "POL-2026-8842",
+    "hospital": {
+      "id": "HOSP-CHENNAI-01",
+      "name": "Technoverse Partner Hospital",
+      "department": "General Medicine"
+    },
+    "updatedAt": "2026-04-09T17:41:45.184Z",
+    "status": "DRAFT_CODED",
+    "codes": [
+      {
+        "system": "ICD-10",
+        "code": "E11.65",
+        "label": "Type 2 diabetes mellitus with hyperglycemia",
+        "confidence": 94
+      },
+      {
+        "system": "ICD-10",
+        "code": "E11.40",
+        "label": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "confidence": 86
+      },
+      {
+        "system": "CPT",
+        "code": "99214",
+        "label": "Established patient outpatient evaluation and management",
+        "confidence": 81
+      },
+      {
+        "system": "CPT",
+        "code": "83036",
+        "label": "Hemoglobin A1c laboratory test",
+        "confidence": 90
+      },
+      {
+        "system": "ICD-10",
+        "code": "I10",
+        "label": "Essential hypertension",
+        "confidence": 72
+      }
+    ],
+    "medicines": [
+      {
+        "system": "RxNorm",
+        "code": "860975",
+        "label": "Metformin 500 MG oral tablet",
+        "confidence": 88
+      }
+    ],
+    "evidence": [
+      "Ordered test: HbA1c",
+      "Ordered test: basic metabolic panel",
+      "Prescribed medicine: metformin"
+    ],
+    "estimatedAmount": 4700
+  },
+  {
+    "id": "CLM-ENC-1775756470724",
+    "encounterId": "ENC-1775756470724",
+    "patientId": "PAT-1001",
+    "payer": "CareSure Insurance",
+    "policyNumber": "POL-2026-8842",
+    "hospital": {
+      "id": "HOSP-CHENNAI-01",
+      "name": "Technoverse Partner Hospital",
+      "department": "General Medicine"
+    },
+    "updatedAt": "2026-04-09T17:41:10.800Z",
+    "status": "DRAFT_CODED",
+    "codes": [
+      {
+        "system": "ICD-10",
+        "code": "E11.65",
+        "label": "Type 2 diabetes mellitus with hyperglycemia",
+        "confidence": 94
+      },
+      {
+        "system": "ICD-10",
+        "code": "E11.40",
+        "label": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "confidence": 86
+      },
+      {
+        "system": "CPT",
+        "code": "99214",
+        "label": "Established patient outpatient evaluation and management",
+        "confidence": 81
+      },
+      {
+        "system": "CPT",
+        "code": "83036",
+        "label": "Hemoglobin A1c laboratory test",
+        "confidence": 90
+      },
+      {
+        "system": "ICD-10",
+        "code": "I10",
+        "label": "Essential hypertension",
+        "confidence": 72
+      }
+    ],
+    "medicines": [
+      {
+        "system": "RxNorm",
+        "code": "860975",
+        "label": "Metformin 500 MG oral tablet",
+        "confidence": 88
+      }
+    ],
+    "evidence": [
+      "Ordered test: HbA1c",
+      "Ordered test: basic metabolic panel",
+      "Prescribed medicine: metformin"
+    ],
+    "estimatedAmount": 4700
+  }
+]

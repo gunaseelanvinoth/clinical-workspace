@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Clinical Documentation System</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <strong>Technoverse</strong>
+            <small>Clinical AI</small>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Workspace navigation">
+          <a href="#encounter" class="nav-link active">Live Encounter</a>
+          <a href="#coding" class="nav-link">Coding Desk</a>
+          <a href="#records" class="nav-link">MRD Queue</a>
+          <a href="#analytics" class="nav-link">Admin View</a>
+          <a href="#history" class="nav-link">Saved Visits</a>
+          <a href="/" class="nav-link">Home</a>
+        </nav>
+
+        <label class="field-label" for="roleSelect">Secure role</label>
+        <select id="roleSelect" class="select-input">
+          <option value="doctor">Doctor</option>
+          <option value="nurse">Nurse</option>
+          <option value="coder">Medical Coder</option>
+          <option value="admin">Hospital Admin</option>
+        </select>
+
+        <div class="access-panel" id="accessPanel" aria-live="polite">
+          Role-based access active
+        </div>
+      </aside>
+
+      <main>
+        <section class="topbar" aria-label="Patient context">
+          <div>
+            <p class="eyebrow">AI-powered smart clinical documentation</p>
+            <h1>Voice + Vision + NLP clinical note assistant</h1>
+          </div>
+          <img
+            class="clinician-photo"
+            src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+            alt="Clinician using a digital tablet in a hospital"
+          />
+        </section>
+
+        <section id="encounter" class="workspace-band">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Live Encounter</p>
+              <h2>Capture the visit once. Structure it instantly.</h2>
+            </div>
+            <div class="status-pill" id="listeningStatus">Ready</div>
+          </div>
+
+          <div class="encounter-grid">
+            <article class="panel transcript-panel">
+              <div class="panel-header">
+                <h3>Doctor Speech</h3>
+                <button id="micButton" class="primary-button" type="button">Start voice</button>
+              </div>
+              <textarea id="transcriptInput" aria-label="Doctor speech transcript"></textarea>
+              <div class="button-row">
+                <button id="sampleButton" class="secondary-button" type="button">Load demo encounter</button>
+                <button id="processButton" class="primary-button" type="button">Generate note + codes</button>
+              </div>
+              <p id="saveStatus" class="insight-text">Node server saves each generated encounter when you run with npm start.</p>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Patient Snapshot</h3>
+                <span class="tag">FHIR-ready</span>
+              </div>
+              <div class="patient-card">
+                <div>
+                  <strong id="patientName">Asha Raman</strong>
+                  <small id="patientMeta">42F | OPD | Diabetes follow-up</small>
+                </div>
+                <span class="risk-score" id="riskScore">Low risk</span>
+              </div>
+              <dl class="vitals">
+                <div><dt>BP</dt><dd id="bpValue">132/84</dd></div>
+                <div><dt>Pulse</dt><dd id="pulseValue">86</dd></div>
+                <div><dt>SpO2</dt><dd id="spoValue">98%</dd></div>
+                <div><dt>Glucose</dt><dd id="glucoseValue">168</dd></div>
+              </dl>
+              <label class="upload-zone" for="visionUpload">
+                <input id="visionUpload" type="file" accept="image/*" />
+                <span>Upload prescription, wound, scan, or report image</span>
+              </label>
+              <img id="visionPreview" class="vision-preview" alt="Uploaded clinical reference preview" />
+              <p id="visionResult" class="insight-text">Vision assistant waiting for a clinical image.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="workspace-band">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Connected Care</p>
+              <h2>Patient, hospital treatment, EHR and insurance stay linked.</h2>
+            </div>
+          </div>
+          <div id="workflowSummary" class="workflow-summary">
+            <p class="placeholder-text">Generate a note to create backend EHR and insurance claim records.</p>
+          </div>
+        </section>
+
+        <section id="coding" class="workspace-band two-column">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Structured Clinical Documentation</h3>
+              <button id="copyNoteButton" class="secondary-button" type="button">Copy note</button>
+            </div>
+            <div class="soap-note" id="soapNote" aria-live="polite">
+              <p class="placeholder-text">Generate documentation to see SOAP sections, medications, orders, and follow-up tasks.</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Real-time Medical Coding</h3>
+              <span class="tag">ICD / CPT</span>
+            </div>
+            <div id="codeList" class="code-list" aria-live="polite">
+              <p class="placeholder-text">Coding suggestions will appear after NLP extraction.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="workspace-band two-column">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>NLP Entities</h3>
+              <span class="tag">NER</span>
+            </div>
+            <div id="entityList" class="entity-list">
+              <p class="placeholder-text">Medication, test, and symptom entities appear after analysis.</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Safety + Completeness</h3>
+              <span class="tag">Alerts</span>
+            </div>
+            <div id="safetyList" class="safety-list">
+              <p class="placeholder-text">Missing allergies, red flags, and adherence alerts appear here.</p>
+            </div>
+          </article>
+        </section>
+
+        <section id="records" class="workspace-band">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Nurses + MRD + Coding Team</p>
+              <h2>One queue from clinical note to claim-ready record.</h2>
+            </div>
+          </div>
+          <div class="queue-grid" id="queueGrid"></div>
+        </section>
+
+        <section id="history" class="workspace-band">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Node.js backend</p>
+              <h2>Saved encounter history for demo handoff.</h2>
+            </div>
+            <button id="refreshHistoryButton" class="secondary-button" type="button">Refresh history</button>
+          </div>
+          <div id="historyList" class="history-list">
+            <p class="placeholder-text">Start the Node server and generate a note to save encounter history.</p>
+          </div>
+        </section>
+
+        <section id="analytics" class="workspace-band">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Business value</p>
+              <h2>Workload down, documentation speed up, safer records.</h2>
+            </div>
+          </div>
+          <div class="metric-grid">
+            <div class="metric"><strong id="timeSavedMetric">68%</strong><span>less manual entry</span></div>
+            <div class="metric"><strong id="claimMetric">24</strong><span>records ready for coding</span></div>
+            <div class="metric"><strong id="errorMetric">9</strong><span>missing-data alerts prevented</span></div>
+            <div class="metric"><strong id="roiMetric">3.8x</strong><span>estimated admin ROI</span></div>
+          </div>
+          <div class="timeline">
+            <div><b>Phase 01</b><span>System design & architecture</span></div>
+            <div><b>Phase 02</b><span>AI / NLP model development</span></div>
+            <div><b>Phase 03</b><span>Hospital pilot & integration</span></div>
+            <div><b>Phase 04</b><span>Full deployment & scale-up</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
